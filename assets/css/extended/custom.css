@@ -1,0 +1,73 @@
+/* ---------- Modo claro ---------- */
+:root {
+  --theme: #f7f4ee;
+  --entry: #fffdf8;
+  --primary: #1b1f27;
+  --secondary: #5b6270;
+  --tertiary: #e6e0d4;
+  --content: #262b35;
+  --code-bg: #efe9dd;
+  --border: #ddd5c6;
+  --accent: #b7791f;
+}
+
+/* ---------- Modo oscuro ---------- */
+.dark,
+:root[data-theme="dark"] {
+  --theme: #0e1117;
+  --entry: #161b24;
+  --primary: #e6e8ec;
+  --secondary: #9aa3b2;
+  --tertiary: #232a36;
+  --content: #d3d7de;
+  --code-bg: #12161e;
+  --border: #262e3b;
+  --accent: #e0a43a;
+}
+
+/* ---------- Tipografía ---------- */
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+h1, h2, h3, .logo a, .post-title, .entry-header h2 {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  letter-spacing: -0.02em;
+}
+code, pre {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* ---------- Acento ---------- */
+.post-content a {
+  color: var(--accent);
+  box-shadow: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.post-content a:hover { text-decoration-thickness: 2px; }
+
+#menu a:hover,
+#menu .active { color: var(--accent); }
+
+.post-content h2 {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.6rem;
+}
+
+.post-content blockquote {
+  border-inline-start: 3px solid var(--accent);
+  background: var(--entry);
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+/* Tarjetas de la portada */
+.post-entry {
+  border: 1px solid var(--border);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.post-entry:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}

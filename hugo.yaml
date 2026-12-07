@@ -1,0 +1,94 @@
+baseURL: "https://daniel-hugin.github.io/"
+locale: es-ES
+defaultContentLanguage: es
+title: "Daniel aka Hugin · CTI & datos"
+theme: PaperMod
+
+enableRobotsTXT: true
+enableGitInfo: true          # fecha de "última modificación" desde git
+removePathAccents: true      # URLs sin tildes: /categories/ingenieria-de-datos/
+buildDrafts: false
+buildFuture: false
+
+pagination:
+  pagerSize: 10
+
+taxonomies:
+  tag: tags
+  category: categories
+  series: series             # para agrupar series de artículos (p. ej. un reto de 90 días)
+
+outputs:
+  home: [HTML, RSS, JSON]    # JSON necesario para el buscador
+
+minify:
+  minifyOutput: true
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true           # permite HTML dentro del Markdown
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+
+params:
+  env: production            # activa Open Graph, Twitter Cards y meta SEO
+  description: "Inteligencia de amenazas, desinformación y datos."
+  author: "César"
+  images: ["images/og-default.png"]   # imagen por defecto para tarjetas sociales
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShareButtons: [linkedin, x]
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: true
+  ShowToc: true
+  TocOpen: false
+  ShowLastMod: true
+
+  homeInfoParams:
+    Title: "Hola 👋"
+    Content: >
+      Escribo sobre Cyber Threat Intelligence, desinformación e ingeniería de datos.
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/daniel-hugin"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/vc5iwlnfkm/"
+    - name: x
+      url: "https://x.com/daniel-hugin"
+    - name: rss
+      url: "index.xml"
+
+  cover:
+    responsiveImages: true
+    hidden: false
+    hiddenInList: false
+
+  fuseOpts:
+    keys: ["title", "permalink", "summary", "content"]
+
+menu:
+  main:
+    - identifier: datos
+      name: Ingeniería de Datos
+      url: /categories/ingenieria-de-datos/
+      weight: 20
+    - identifier: archives
+      name: Archivo
+      url: /archives/
+      weight: 40
+    - identifier: search
+      name: Buscar
+      url: /search/
+      weight: 50
+    - identifier: about
+      name: Sobre mí
+      url: /about/
+      weight: 60
