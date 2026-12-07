@@ -36,7 +36,7 @@ markup:
 params:
   env: production            # activa Open Graph, Twitter Cards y meta SEO
   description: "Inteligencia de amenazas, desinformación y datos."
-  author: "César"
+  author: "Daniel aka Hugin"
   images: ["images/og-default.png"]   # imagen por defecto para tarjetas sociales
   defaultTheme: auto
   ShowReadingTime: true
