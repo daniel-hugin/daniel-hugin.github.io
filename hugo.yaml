@@ -88,7 +88,3 @@ menu:
       name: Buscar
       url: /search/
       weight: 50
-    - identifier: about
-      name: Sobre mí
-      url: /about/
-      weight: 60
